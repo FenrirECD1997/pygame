@@ -1,0 +1,14 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Others?
+game_state.jsonl
+README.md
+# Virtual environments
+.venv
+uv.lock
