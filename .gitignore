@@ -9,6 +9,8 @@ wheels/
 # Others?
 game_state.jsonl
 README.md
+game_events.jsonl
+
 # Virtual environments
 .venv
 uv.lock
